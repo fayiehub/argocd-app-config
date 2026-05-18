@@ -5,6 +5,7 @@ metadata:
   namespace: argocd
 spec:
   project: default
+  autoSync: false
 
   source:
     repoURL: https://github.com/fayiehub/argocd-app-config.git
